@@ -1,0 +1,6 @@
+Faisalabad|Lahore|500
+Faisalabad|Karachi|1000
+Lahore|Islamabad|2000
+Karachi|Quetta|4000
+Islamabad|Faisalabad|800
+Quetta|Lahore|4000

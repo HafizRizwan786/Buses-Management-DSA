@@ -1,0 +1,6 @@
+12|Lahore|50
+3|Quetta|40
+17|Faisalabad|50
+1|Karachi|50
+4|Peshawar|24
+13|Lahore|78
